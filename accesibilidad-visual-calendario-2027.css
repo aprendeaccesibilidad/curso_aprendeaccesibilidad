@@ -1,0 +1,91 @@
+/* Refinamiento de legibilidad, navegación y calendarios · 2027 */
+/* Los textos informativos sobre tarjetas y superficies blancas se mantienen en negro. */
+body.page-index .hero-facts li span,
+body.page-index .hero-facts li strong,
+body.page-index #encuentra-curso .finder-tile-copy small,
+body.page-index #encuentra-curso .finder-tile-copy strong,
+body.page-index #encuentra-curso .finder-help,
+body.page-index #encuentra-curso .finder-explanation,
+body.page-index #encuentra-curso .finder-answer-eyebrow,
+body.page-index .module-outcome p,
+body.page-index .module-outcome .module-overline,
+body.page-index .module-secondary p,
+body.page-index .module-secondary span,
+body.page-index .pathway-benefits li,
+body.page-index .pathway-price span,
+body.page-index .pathway-price p,
+body.page-specialist .specialist-info p,
+body.page-specialist .specialist-module-cards .module-outcome p,
+body.page-specialist .specialist-calendar p,
+body.page-specialist .specialist-calendar caption,
+body.page-specialist .faq-answer p,
+body.page-index .portal-learning-inner p,
+body[class^="page-module-"] .panel p,
+body[class^="page-module-"] .panel li,
+body[class^="page-module-"] .hero-main .lead,
+body[class^="page-module-"] .hero-main .formation-relation {color:#000;}
+/* Etiquetas de itinerarios: rectángulos blancos y descripción negra. */
+body.page-index .hero-facts li {background:#fff;}
+body.page-index .hero-facts span {font-weight:550;}
+/* Eliminar el espacio del antiguo bloque lila del Especialista. */
+body.page-index #encuentra-curso .finder-tile[data-course="especialista"]{gap:0;}
+body.page-index #encuentra-curso .finder-tile[data-course="especialista"] .finder-tile-copy{padding-right:20px;}
+/* Botones de las tarjetas: asegurar texto blanco en hover, activo y foco. */
+body.page-index .module .module-link:not(.module-link-alt):is(:hover,:focus-visible,:active),
+body.page-specialist .module .module-link:not(.module-link-alt):is(:hover,:focus-visible,:active),
+body.page-index #microcredencial-ia .module .module-link:is(:hover,:focus-visible) {
+ color:#fff!important;background:var(--c,var(--brand,#831453))!important;
+ border-color:var(--c,var(--brand,#831453))!important;
+}
+/* No confundir el estado del menú con enlaces negros sobre fondo cromático. */
+body[class^="page-module-"] .topbar .site-nav .menu a:not(.btn):is(:hover,:focus-visible,[aria-current="page"]),
+body[class^="page-module-"] .topbar .modules-menu summary:is(:hover,:focus-visible),
+body[class^="page-module-"] .topbar .modules-menu[open]>summary,
+body.page-specialist .topbar .site-nav .menu a:not(.btn):is(:hover,:focus-visible,[aria-current="page"]),
+body.page-index .topbar .site-nav .menu a:not(.btn):is(:hover,:focus-visible,[aria-current="page"]),
+body[class^="page-"] .topbar .modules-menu .modules-dropdown a:is(:hover,:focus-visible,[aria-current="page"]) {
+ color:#fff!important;
+ background:var(--brand,#831453)!important;
+ border-radius:8px;text-decoration:none;
+}
+body[class^="page-"] .topbar .site-nav .menu a:not(.btn):is(:hover,:focus-visible,[aria-current="page"]),
+body[class^="page-"] .topbar .modules-menu summary:is(:hover,:focus-visible){padding-inline:9px;}
+/* En escritorio, las tarjetas colocan los ECTS en la esquina, no bajo el título. */
+body.page-index .module header .module-heading-row {display:flex;align-items:flex-start;justify-content:space-between;gap:15px;min-height:56px;}
+body.page-index .module header .module-heading-row h3 {flex:1;min-width:0;margin:0;line-height:1.24;}
+body.page-index .module header .module-heading-row .ects {flex:0 0 auto;min-width:76px;text-align:center;white-space:nowrap;align-self:flex-start;margin:0;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.23);color:#fff;font-size:.88rem;font-weight:850;padding:6px 10px;}
+body.page-specialist .specialist-module-cards .module-heading-row h3 {font-size:1.12rem;}
+@media(max-width:470px){body.page-index .module header .module-heading-row{flex-direction:column;gap:10px;min-height:0;}body.page-index .module header .module-heading-row .ects{align-self:flex-start;}}
+/* Calendario del Especialista; enlaces solo en la columna de nombre. */
+body.page-specialist .specialist-calendar .itinerary-table{min-width:0;table-layout:auto;width:100%;}
+body.page-specialist .specialist-calendar .itinerary-table :is(th,td){vertical-align:middle;padding:14px 18px;color:#000;}
+body.page-specialist .specialist-calendar .itinerary-table :is(th:first-child,td:first-child){width:61%;}
+body.page-specialist .specialist-calendar .itinerary-table tbody th{font-weight:750;}
+body.page-specialist .specialist-calendar .itinerary-table a{color:#831453;font-weight:800;text-decoration:underline;text-underline-offset:.16em;}
+body.page-specialist .specialist-calendar .itinerary-table a:hover{color:#4f0a32;}
+body.page-specialist .specialist-calendar .itinerary-table .itinerary-welcome{background:#f7edf3;}
+body.page-specialist .specialist-calendar .calendar-row-sub{display:block;margin-top:3px;font-size:.84rem;color:#000;font-weight:500;}
+body.page-specialist .level-test-cta{display:inline-flex;margin-top:14px;max-width:100%;text-align:center;align-items:center;justify-content:center;white-space:normal;line-height:1.4;min-height:48px;padding:12px 17px;color:#fff!important;background:#831453;border-color:#831453;}
+body.page-specialist .level-test-cta:is(:hover,:focus-visible){color:#fff!important;background:#570c36;border-color:#570c36;}
+@media(max-width:540px){body.page-specialist .specialist-calendar .itinerary-table{min-width:0;}body.page-specialist .specialist-calendar .itinerary-table :is(th,td){padding:11px 9px;font-size:.87rem;overflow-wrap:anywhere;}}
+/* Fechas en tarjetas accesibles: la fecha completa permanece en un <time> legible por lectores de pantalla. */
+body[class^="page-module-"] .module-dates{overflow:hidden;}
+body[class^="page-module-"] .module-dates-intro{color:#000;max-width:72ch;line-height:1.55;}
+body[class^="page-module-"] .session-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:23px 0;}
+body[class^="page-module-"] .session-card{min-width:0;list-style:none;border:1px solid #d5d9e0;border-top:4px solid var(--brand,#831453);border-radius:12px;background:#fff;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#000;}
+body[class^="page-module-"] .session-num{font-size:.82rem;font-weight:750;color:#000;}
+body[class^="page-module-"] .session-card time{display:flex;flex-direction:column;align-items:center;line-height:1.05;color:var(--brand,#831453);font-weight:850;}
+body[class^="page-module-"] .session-day{font-size:clamp(1.7rem,3vw,2.4rem);font-variant-numeric:tabular-nums;}
+body[class^="page-module-"] .session-month{letter-spacing:.06em;font-size:.95rem;}
+body[class^="page-module-"] .session-weekday{font-size:.82rem;color:#000;line-height:1.35;margin-top:7px;}
+body[class^="page-module-"] .session-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+body[class^="page-module-"] .session-extra{padding:15px 18px;border-left:4px solid var(--brand,#831453);background:#f7f8fa;border-radius:8px;}
+body[class^="page-module-"] .session-extra strong{color:#000;display:block;}
+body[class^="page-module-"] .session-extra p{color:#000;margin:6px 0 0;}
+body[class^="page-module-"] .visually-hidden{position:absolute!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;width:1px!important;height:1px!important;overflow:hidden!important;white-space:nowrap!important;}
+@media(max-width:870px){body[class^="page-module-"] .session-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){body[class^="page-module-"] .session-extras{grid-template-columns:1fr;}body[class^="page-module-"] .session-grid{gap:9px;}body[class^="page-module-"] .session-card{padding:12px 6px;}}
+/* Norma UNE destacada en M4 sin atribuir una obligación legal genérica a toda la web. */
+body.page-module-4 .evaluation-une-callout{margin:18px 0 20px;padding:16px 18px;background:#f0f6ee;border-left:4px solid var(--brand,#4D7D32);border-radius:0 11px 11px 0;}
+body.page-module-4 .evaluation-une-callout h2{font-size:1.04rem;line-height:1.4;margin:0 0 8px;color:#000;}
+body.page-module-4 .evaluation-une-callout p{margin:0;color:#000;line-height:1.5;}

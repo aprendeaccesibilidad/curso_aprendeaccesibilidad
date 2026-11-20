@@ -1,27 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://aprendeaccesibilidad.udl.cat/especialista-accesibilidad.html</loc>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/modulo1-fundamentos.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/modulo2-diseno.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/modulo3-codificacion.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/modulo4-evaluacion.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
   </url>
   <url>
     <loc>https://aprendeaccesibilidad.udl.cat/modulo5-documentos.html</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://aprendeaccesibilidad.udl.cat/ia-accesibilidad.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://aprendeaccesibilidad.udl.cat/declaracion-accesibilidad.html</loc>
+    <lastmod>2026-11-19</lastmod>
   </url>
 </urlset>

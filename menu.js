@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (faqToggle && faqItems.length) {
     const faqLabel = faqToggle.querySelector(".faq-toggle-label");
-    let faqOpen = true;
+    let faqOpen = false;
 
     const setFaqState = (open) => {
       faqOpen = open;
@@ -132,7 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
       faqToggle.setAttribute("aria-expanded", String(open));
     };
 
-    setFaqState(true);
+    setFaqState(false);
 
     faqToggle.addEventListener("click", (event) => {
       event.preventDefault();

@@ -1,0 +1,133 @@
+/* AprendeAccesibilidad · Identidad institucional 2027, sin llave A11y. */
+:root{--brand-general:#831453;--m1:#386FB4;--m2:#99602E;--m3:#254A5C;--m4:#4D7D32;--m5:#9F1F14;--ia:#000000}
+body.page-index{--brand:#831453;--brand-dark:#6b0e42;--brand-soft:#f7edf3}
+body.page-module-1{--brand:#386FB4;--module:#386FB4;--brand-dark:#274d7b}
+body.page-module-2:not(.page-ia){--brand:#99602E;--module:#99602E;--brand-dark:#69411e}
+body.page-module-3{--brand:#254A5C;--module:#254A5C;--brand-dark:#17303c}
+body.page-module-4{--brand:#4D7D32;--module:#4D7D32;--brand-dark:#355622}
+body.page-module-5{--brand:#9F1F14;--module:#9F1F14;--brand-dark:#74150e}
+body.page-ia{--brand:#000;--brand-dark:#000;--brand-soft:#f4f4f4;--module:#000}
+body.page-index .module-color-m1{--c:var(--m1)}
+body.page-index .module-color-m2{--c:var(--m2)}
+body.page-index .module-color-m3{--c:var(--m3)}
+body.page-index .module-color-m4{--c:var(--m4)}
+body.page-index .module-color-m5{--c:var(--m5)}
+body.page-index .module-color-ia{--c:var(--ia)}
+body.page-index #encuentra-curso .finder-tile-badge-m1{background:var(--m1)}
+body.page-index #encuentra-curso .finder-tile-badge-m2{background:var(--m2)}
+body.page-index #encuentra-curso .finder-tile-badge-m3{background:var(--m3)}
+body.page-index #encuentra-curso .finder-tile-badge-m4{background:var(--m4)}
+body.page-index #encuentra-curso .finder-tile-badge-m5{background:var(--m5)}
+body.page-index #encuentra-curso .finder-tile-badge-ia{background:var(--ia)}
+/* Cabecera institucional. Logotipo UdL–FC oficial + título mayor, navegación en fila propia. */
+body[class^="page-"] .topbar{background:#fff;padding:18px 0 12px}
+body[class^="page-"] .topbar .nav{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+body[class^="page-"] header.topbar a.logo{display:flex;gap:22px;align-items:center;text-decoration:none;width:fit-content;max-width:100%;color:#000}
+body[class^="page-"] header.topbar .header-udl-fc-official{display:block;flex:0 0 auto;width:clamp(145px,17vw,220px);max-width:40vw;height:auto;object-fit:contain;min-height:54px}
+body[class^="page-"] header.topbar .logo-text{display:flex;flex-direction:column;gap:5px;align-items:flex-start;min-width:0}
+body[class^="page-"] header.topbar .logo-title{display:block;max-width:54ch;font-size:clamp(1.25rem,2.15vw,1.72rem);font-weight:850;line-height:1.15;letter-spacing:-.025em;color:#000}
+body[class^="page-"] header.topbar .logo-subline{font-size:clamp(.84rem,1.25vw,1rem);font-weight:650;color:#000;line-height:1.3}
+body[class^="page-"] .topbar .site-nav{width:100%;border-top:1px solid #e8e8eb;padding-top:12px}
+body[class^="page-"] .topbar .site-nav .menu{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:10px clamp(14px,2vw,28px)}
+body[class^="page-"] .topbar .site-nav .menu>li:last-child{margin-left:auto}
+body[class^="page-"] .topbar .site-nav .menu a:not(.btn),body[class^="page-"] .topbar .modules-menu summary{color:#000;font-weight:740}
+body[class^="page-"] .topbar .menu a.btn-primary{background:#831453!important;color:#fff!important;border-color:#831453!important;white-space:nowrap}
+/* Negro para textos sobre superficies blancas; fondos de módulos mantienen su propio texto blanco. */
+body[class^="page-"]{color:#000}
+body[class^="page-"] :is(.hero h1,.hero .h1,.hero .eyebrow,.hero .lead,.hero .formation-relation,.hero .specialist-composition,.section h2,.section > .wrap > p,.breadcrumbs,.logo-text,.faq-item summary,.panel h2){color:#000}
+body.page-index .hero{background:#fff;padding:clamp(22px,3vw,42px) 0 48px}
+body.page-index .hero-panel{box-shadow:none;border:1px solid #e3e4e8;border-radius:24px}
+body.page-index .hero-main{gap:18px 34px;padding:clamp(22px,3.5vw,46px)}
+body.page-index .hero-title-block{align-self:end}
+body.page-index .hero .h1{max-width:19ch;font-size:clamp(2.2rem,5vw,4rem);line-height:1.03;letter-spacing:-.048em;color:#000;margin:.2rem 0 .7rem}
+body.page-index .hero-copy{grid-column:1;max-width:660px;padding:0;align-self:start}
+body.page-index .hero .lead{max-width:54ch;font-size:clamp(1.05rem,1.55vw,1.2rem);color:#000;line-height:1.5}
+body.page-index .hero .eyebrow{color:#000;font-size:.75rem;letter-spacing:.06em}
+body.page-index .hero .actions{margin-top:18px}
+body.page-index .hero .actions .btn-alt{color:#000;background:#fff}
+body.page-index .ambitos-hero-visual{grid-column:2;grid-row:1 / span 2;min-height:0;padding:0;align-self:center}
+body.page-index .ambitos-figure{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;max-width:405px;margin:0 auto}
+body.page-index .ambitos-figure picture,body.page-index .ambitos-figure img{display:block;width:100%;height:auto;object-fit:contain}
+body.page-index .ambitos-figure figcaption{font-size:.79rem;text-align:center;color:#000;line-height:1.35}
+body.page-index .hero-main>.hero-meta-bar{grid-column:1 / -1;margin-top:16px;max-width:100%;background:#f9f9fa;border-color:#e6e6e9;border-left-color:#831453;color:#000}
+body.page-index .hero-meta-bar .hero-meta-detail{color:#000}
+body.page-index .hero-info-band{background:#831453}
+/* Identificación de módulos sin marcas de llave. */
+body.page-index .module .module-brand-chip{display:flex;align-items:center;max-height:none;margin:0 0 12px}
+body.page-index .module .module-brand-letter{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid rgba(255,255,255,.8);border-radius:8px;padding:5px 11px;font-size:.98rem;font-weight:850;min-height:34px;color:#fff;letter-spacing:.03em}
+body[class^="page-module-"] .course-label,body.page-ia .course-label{display:inline-block;width:fit-content;max-width:100%;border:2px solid currentColor;border-radius:9px;padding:8px 13px;margin:0 0 18px;font-size:1rem;line-height:1.4;font-weight:800;color:var(--brand)}
+body[class^="page-module-"] .hero-main>.access-test-banner{padding:20px 24px;align-items:flex-start;background:#f7f9fc;border-color:#d4dbe4;border-left-color:#831453;color:#000}
+body[class^="page-module-"] .access-test-banner .hero-meta-label{font-size:.9rem;color:#000}
+body[class^="page-module-"] .access-test-banner .hero-meta-detail{font-size:1rem;line-height:1.6;font-weight:650;color:#000;max-width:100%;width:100%;}
+body.page-specialist .specialist-identity-label{display:inline-flex;background:#f5edf3;color:#000;font-size:.89rem;font-weight:800;border-radius:40px;padding:.55rem .9rem;max-width:100%}
+body.page-index #encuentra-curso .finder-tile-badge-especialista{display:flex;align-items:center;justify-content:center;border-radius:11px;min-width:58px;height:44px;padding:2px 5px;font-size:.75rem;font-weight:800;color:#fff;background:#831453}
+body.page-specialist .m1-knowledge-callout{background:#f5f8fe;color:#000}
+body.page-specialist .m1-knowledge-callout :is(h3,p){color:#000}
+/* CTA del Especialista centrada y legible. */
+body.page-specialist .contact-layout{align-items:stretch}
+body.page-specialist .contact-action{background:#f9eff5;border:1px solid #ead4e1;border-radius:16px;padding:clamp(20px,2.5vw,30px);display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:9px}
+body.page-specialist .contact-action .contact-email-button{display:flex;align-items:center;justify-content:center;text-align:center;max-width:none;white-space:normal;width:100%;min-height:55px;line-height:1.35;background:#831453;color:#fff}
+body.page-specialist .contact-action .contact-email-lead{margin:10px 0 0;color:#000;text-align:center}
+body.page-specialist .contact-action p{color:#000;text-align:center;margin:0}
+body.page-specialist .contact-action .contact-email-address{color:#000;font-weight:770;text-decoration:underline;overflow-wrap:anywhere}
+/* Pie: nombre de oferta a izquierda y logotipo UdL–FC oficial a derecha. */
+body[class^="page-"] .site-footer .footer-shell{display:flex;justify-content:space-between;align-items:center;gap:22px}
+body[class^="page-"] .site-footer .footer-primary{min-width:0;flex:1}
+body[class^="page-"] .site-footer .footer-primary .footer-program-name{margin:0;font-size:clamp(1.08rem,1.8vw,1.45rem);max-width:33ch}
+body[class^="page-"] .site-footer .footer-institution{margin-left:auto;flex:0 0 auto}
+body[class^="page-"] .site-footer .footer-institution .footer-logo{width:clamp(145px,19vw,220px);height:auto;background:#fff;border-radius:8px;object-fit:contain;padding:6px}
+/* Tablet / móvil: cabecera con menú accesible, gráfico debajo de texto. */
+@media(max-width:900px){
+ body[class^="page-"] .topbar .nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+ body[class^="page-"] .topbar .menu-toggle{display:inline-flex;grid-column:2;grid-row:1}
+ body[class^="page-"] header.topbar a.logo{grid-column:1;grid-row:1;gap:12px}
+ body[class^="page-"] .topbar .site-nav{grid-column:1 / -1;padding-top:4px;border-top:0;display:none}
+ body[class^="page-"] .topbar .site-nav.is-open{display:block}
+ body[class^="page-"] .topbar .site-nav .menu{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+ body[class^="page-"] .topbar .site-nav .menu>li{width:100%}
+ body[class^="page-"] .topbar .site-nav .menu>li:last-child{margin:0}
+ body[class^="page-"] .topbar .site-nav .menu a:not(.btn),body[class^="page-"] .topbar .modules-menu summary{display:flex;justify-content:space-between;padding:10px 0}
+ body.page-index .ambitos-hero-visual{grid-row:auto;grid-column:1;max-width:350px;width:100%}
+ body.page-index .hero-copy{grid-column:1}
+ body.page-index .hero-main{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+ body.page-index .hero-main>.hero-meta-bar{margin-top:8px}
+}
+@media(max-width:570px){
+ body[class^="page-"] .topbar .header-udl-fc-official{width:86px;max-width:23vw;min-height:42px}
+ body[class^="page-"] header.topbar a.logo{gap:10px}
+ body[class^="page-"] header.topbar .logo-title{font-size:clamp(.9rem,3.65vw,1.15rem);line-height:1.16}
+ body[class^="page-"] header.topbar .logo-subline{font-size:.71rem;line-height:1.24}
+ body.page-index .hero-main{padding:22px 18px}
+ body.page-index .hero .h1{font-size:clamp(2rem,9vw,2.6rem)}
+ body.page-index .ambitos-hero-visual{max-width:270px;align-self:center}
+ body[class^="page-"] .site-footer .footer-institution .footer-logo{width:min(38vw,160px)}
+}
+@media(max-width:390px){body[class^="page-"] .site-footer .footer-shell{flex-direction:column;align-items:flex-start}body[class^="page-"] .site-footer .footer-institution{align-self:flex-end}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+/* Información de acceso junto al encabezado de la ficha, sin repetirla bajo las dos columnas. */
+body[class^="page-module-"] .hero-main > div:first-child .access-test-banner {
+  display:flex;flex-direction:column;align-items:flex-start;gap:5px;
+  width:100%;max-width:100%;margin:20px 0 16px;padding:15px 18px;
+  background:#f8f9fb;border:1px solid #dadfe7;border-left:5px solid #831453;
+  border-radius:12px;box-shadow:none;color:#000;
+}
+body[class^="page-module-"] .hero-main .access-test-banner .hero-meta-label,
+body[class^="page-module-"] .hero-main .access-test-banner .hero-meta-detail {
+  display:block;width:auto;max-width:100%;margin:0;padding:0;color:#000;line-height:1.5;
+}
+body[class^="page-module-"] .hero-main .access-test-banner .hero-meta-label {font-size:.82rem;font-weight:850;letter-spacing:.03em}
+body[class^="page-module-"] .hero-main .access-test-banner .hero-meta-detail {font-size:.93rem;font-weight:500}
+body.page-specialist .specialist-hero-exemption {padding:12px 16px;border-left:4px solid #831453;background:#f8f7f9;border-radius:0 9px 9px 0;color:#000;margin:17px 0;font-size:.96rem;line-height:1.55}
+body.page-specialist .specialist-hero-exemption a{color:#000;text-decoration:underline;font-weight:750}
+/* Textos sobre blanco en negro; las identidades de módulos siguen identificadas por sus fondos. */
+body[class^="page-"] :is(.hero .btn-alt,.module .module-link,.breadcrumbs a,.panel a:not(.btn),.section .wrap > p a:not(.btn)){color:#000}
+body[class^="page-"] .hero .btn-alt {background:#fff}
+
+/* Contraste negro en los textos colocados sobre blanco, sin modificar texto blanco sobre las cabeceras cromáticas. */
+body[class^="page-"] .breadcrumbs :is(a,[aria-current="page"]),
+body[class^="page-"] .course-label,
+body[class^="page-"] :is(.panel .help-text,.section .lead,.related-formations p,.related-tile span,.faq-answer p,.faq-answer a,.module-outcome .module-overline,.module-outcome p,.module-secondary span,.module-secondary p) {
+  color:#000;
+}
+body[class^="page-"] .course-label{border-color:var(--brand,#831453)}

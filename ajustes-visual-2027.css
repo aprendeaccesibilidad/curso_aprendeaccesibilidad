@@ -1,0 +1,60 @@
+/* Ajustes visuales solicitados: sin sustituir la identidad institucional UdL. */
+/* 1. Selector visual de intereses (sustituye al desplegable). */
+body.page-index #encuentra-curso .institutional-finder-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;}
+body.page-index #encuentra-curso .finder-introduction {max-width:850px;}
+body.page-index #encuentra-curso .finder-introduction p:last-child {max-width:72ch;}
+body.page-index #encuentra-curso .finder-panel {padding:clamp(16px,2.7vw,28px);background:#fff;}
+body.page-index #encuentra-curso .finder-choice-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+body.page-index #encuentra-curso .finder-tile {appearance:none;position:relative;display:flex;align-items:flex-start;gap:11px;text-align:left;min-height:100px;width:100%;border-radius:14px;border:1.5px solid #cdd2db;background:#fff;color:#101828;padding:16px 12px;font:inherit;line-height:1.3;cursor:pointer;transition:box-shadow .15s,border-color .15s,background-color .15s;}
+body.page-index #encuentra-curso .finder-tile:hover {border-color:#7a1f56;box-shadow:0 3px 14px rgba(60,28,48,.1);}
+body.page-index #encuentra-curso .finder-tile:focus-visible {outline:3px solid #7a1f56;outline-offset:3px;}
+body.page-index #encuentra-curso .finder-tile[aria-pressed="true"] {border:2px solid #7a1f56;background:#faf3f8;box-shadow:0 0 0 1px #7a1f56 inset;}
+body.page-index #encuentra-curso .finder-tile-badge {flex:0 0 auto;display:inline-flex;justify-content:center;align-items:center;min-width:42px;height:42px;padding:0 6px;border-radius:11px;background:#7a1f56;color:#fff;font-weight:850;font-size:.8rem;letter-spacing:-.015em;white-space:nowrap;}
+body.page-index #encuentra-curso .finder-tile-badge-m1{background:#1E71B9;}
+body.page-index #encuentra-curso .finder-tile-badge-m2{background:#A35D20;}
+body.page-index #encuentra-curso .finder-tile-badge-m3{background:#154B5E;}
+body.page-index #encuentra-curso .finder-tile-badge-m4{background:#3C7F24;}
+body.page-index #encuentra-curso .finder-tile-badge-m5{background:#AE0000;}
+body.page-index #encuentra-curso .finder-tile-badge-ia{background:#111;}
+body.page-index #encuentra-curso .finder-tile-copy {display:flex;flex-direction:column;gap:5px;min-width:0;padding:2px 13px 0 0;}
+body.page-index #encuentra-curso .finder-tile-copy strong{font-size:.95rem;line-height:1.25;font-weight:820;}
+body.page-index #encuentra-curso .finder-tile-copy small {font-size:.81rem;line-height:1.35;color:#475467;}
+body.page-index #encuentra-curso .finder-tile-check {display:none;position:absolute;top:7px;right:9px;color:#7a1f56;font-size:1rem;font-weight:900;}
+body.page-index #encuentra-curso .finder-tile[aria-pressed="true"] .finder-tile-check {display:block;}
+body.page-index #encuentra-curso .finder-answer {display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:none;border-left-width:5px;margin-top:20px;padding:18px 20px;}
+body.page-index #encuentra-curso .finder-answer-text {min-width:0;}
+body.page-index #encuentra-curso .finder-course {font-size:1.23rem;line-height:1.32;}
+body.page-index #encuentra-curso .finder-answer .btn {flex:0 0 auto;text-align:center;}
+/* 2. IA es una microcredencial propia en preparación: tarjeta destacada a todo el ancho. */
+body.page-index #microcredencial-ia .ia-standalone-card{max-width:none;width:100%;margin-top:22px;}
+body.page-index #microcredencial-ia .ia-standalone-card .module{max-width:none;min-height:0;width:100%;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:stretch;border:1px solid #111;}
+body.page-index #microcredencial-ia .ia-standalone-card .module header{grid-column:1/-1;padding:23px 26px;background:#111;color:#fff;}
+body.page-index #microcredencial-ia .ia-standalone-card .module h3 {font-size:clamp(1.2rem,2.2vw,1.65rem);}
+body.page-index #microcredencial-ia .ia-standalone-card .module-outcome{grid-column:1;padding:24px 26px;}
+body.page-index #microcredencial-ia .ia-standalone-card .module-secondary{grid-column:2;padding:24px 26px;margin-top:0;border-left:1px solid #e3e4e6;}
+body.page-index #microcredencial-ia .ia-standalone-card .module-actions{grid-column:1/-1;display:flex;justify-content:flex-end;margin:0;padding:0 26px 24px;}
+body.page-index #microcredencial-ia .ia-standalone-card .module-link{width:auto;min-width:230px;padding-inline:22px;}
+/* 3. Navegación entre cursos, inequívocamente separada en todos los módulos. */
+body[class^="page-module-"] .module-sequence.wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;column-gap:30px;row-gap:14px;padding-top:25px;padding-bottom:25px;}
+body[class^="page-module-"] .module-sequence.wrap a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 19px;border:1px solid #d0d5dd;border-radius:11px;background:#fff;color:var(--ink,#101828);font-weight:700;line-height:1.3;text-decoration:none;}
+body[class^="page-module-"] .module-sequence.wrap a:hover{border-color:var(--brand,#7a1f56);background:var(--brand-soft,#faf3f8);}
+body[class^="page-module-"] .module-sequence.wrap a:focus-visible{outline:3px solid var(--brand,#7a1f56);outline-offset:3px;}
+@media(max-width:1050px){body.page-index #encuentra-curso .finder-choice-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:760px){
+ body.page-index #encuentra-curso .finder-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+ body.page-index #encuentra-curso .finder-tile{min-height:108px;padding:13px 10px;gap:8px;}
+ body.page-index #encuentra-curso .finder-tile-badge{min-width:37px;height:37px;font-size:.75rem;}
+ body.page-index #encuentra-curso .finder-answer{display:block;}
+ body.page-index #encuentra-curso .finder-answer .btn{display:inline-flex;margin-top:4px;}
+ body.page-index #microcredencial-ia .ia-standalone-card .module{grid-template-columns:1fr;}
+ body.page-index #microcredencial-ia .ia-standalone-card .module-outcome{grid-column:1;padding:19px 20px 10px;}
+ body.page-index #microcredencial-ia .ia-standalone-card .module-secondary{grid-column:1;border-left:0;border-top:1px solid #e3e4e6;padding:16px 20px;}
+ body.page-index #microcredencial-ia .ia-standalone-card .module-actions{grid-column:1;padding:0 20px 20px;}
+ body.page-index #microcredencial-ia .ia-standalone-card .module-link{width:100%;}
+}
+@media(max-width:600px){body[class^="page-module-"] .module-sequence.wrap{flex-direction:column;align-items:stretch;gap:14px;}body[class^="page-module-"] .module-sequence.wrap a{width:100%;}}
+@media(max-width:420px){body.page-index #encuentra-curso .finder-choice-grid{grid-template-columns:1fr;}body.page-index #encuentra-curso .finder-tile{min-height:72px;}}
+@media(prefers-reduced-motion:reduce){body.page-index #encuentra-curso .finder-tile{transition:none;}}
+@media(forced-colors:active){body.page-index #encuentra-curso .finder-tile[aria-pressed="true"]{outline:2px solid Highlight;outline-offset:-3px;}}
+/* Pequeño espacio visual entre la flecha y el nombre del curso. */
+body[class^="page-module-"] .module-sequence.wrap a span[aria-hidden="true"]{padding-inline:.22em;}

@@ -1,0 +1,49 @@
+/* Ajustes de precisión · edición 2027 · índices, fechas y componentes */
+/* Los enlaces del índice nunca usarán texto oscuro sobre el color de módulo.
+   Se aplican al pasar el puntero, al enfocar con teclado y al seleccionar sección. */
+body[class^="page-module-"] .sidebar .panel nav a:is(:hover, :focus-visible, :active, .is-current, [aria-current="location"], [aria-current="true"], [aria-current="page"]) {
+  color:#ffffff !important;
+  background:var(--brand, #831453) !important;
+  text-decoration-color:#ffffff !important;
+  border-color:transparent;
+}
+body[class^="page-module-"] .sidebar .panel nav a:focus-visible {
+  outline:3px solid var(--brand,#831453);
+  outline-offset:3px;
+  box-shadow:0 0 0 2px #fff inset;
+}
+/* Meses completos: permitir dos líneas si la tarjeta se estrecha. */
+body[class^="page-module-"] .session-card .session-month {
+  font-size:clamp(.84rem,1.25vw,1rem);
+  line-height:1.25;
+  letter-spacing:0;
+  text-transform:capitalize;
+  overflow-wrap:normal;
+}
+/* La Clase 0 comparte fondo blanco con el resto del calendario. */
+body.page-specialist .specialist-calendar .itinerary-table tbody tr.itinerary-welcome,
+body.page-specialist .specialist-calendar .itinerary-table tbody tr.itinerary-welcome > th,
+body.page-specialist .specialist-calendar .itinerary-table tbody tr.itinerary-welcome > td {
+  background:#fff !important;
+}
+/* La caja de acceso es una tarjeta de borde regular, sin banda lateral. */
+body[class^="page-module-"] .hero-main .access-test-banner,
+body[class^="page-module-"] .hero-main > div:first-child .access-test-banner,
+body[class^="page-module-"] .hero-main > .access-test-banner {
+  border:1px solid #d4dbe4 !important;
+  border-radius:12px !important;
+  box-shadow:none !important;
+}
+/* Aplicación práctica comparte la clase y el fondo de Importancia profesional.
+   Colores suaves coherentes con la identidad de cada módulo. */
+body.page-module-1 .outcome-practice.callout {background:#F5FAFE;}
+body.page-module-2:not(.page-ia) .outcome-practice.callout {background:#FCF7F2;}
+body.page-module-3 .outcome-practice.callout {background:#F4FAFB;}
+body.page-module-4 .outcome-practice.callout {background:#F6FBF4;}
+body.page-module-5 .outcome-practice.callout {background:#FFF6F6;}
+body[class^="page-module-"] .outcome-practice.callout {align-items:flex-start;color:#000;}
+body[class^="page-module-"] .outcome-practice.callout p,
+body[class^="page-module-"] .outcome-practice.callout strong {color:#000;}
+@media(max-width:540px){
+  body[class^="page-module-"] .session-card .session-month {font-size:.88rem;}
+}

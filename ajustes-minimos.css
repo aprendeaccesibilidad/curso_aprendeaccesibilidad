@@ -1,0 +1,43 @@
+/* Ajustes discretos: se conserva la hoja institucional original styles.css y los colores M1–M5. */
+body.page-index #modulos .cards {grid-template-columns: repeat(3,minmax(0,1fr));}
+body.page-index #modulos .module {min-width:0;}
+body.page-index #modulos .module-featured {grid-column:auto;}
+body.page-index .independent-ia .module-color-ia {--c:#111111;}
+body.page-index .ia-standalone-card {max-width: calc((100% - 32px)/3); margin-top:24px;}
+body.page-index .ia-standalone-card .module{min-width:0;}
+body.page-index .ia-standalone-card .module header{background:#111;color:#fff;}
+body.page-index .ia-standalone-card .module .module-link{background:#111;border-color:#111;color:#fff;}
+body.page-index .ia-standalone-card .module .module-link:hover{background:#fff;color:#111;}
+body.page-index .independent-note {font-size:.9rem;color:var(--muted);margin-top:14px;}
+body.page-index .institutional-finder {padding-block:36px; background:var(--brand-soft);}
+body.page-index .institutional-finder h2{margin-top:0;}
+body.page-index .institutional-finder-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,1.15fr);align-items:center;gap:26px;}
+body.page-index .finder-panel{background:#fff;border:1px solid rgba(16,24,40,.14);border-radius:18px;padding:24px;box-shadow:0 12px 30px rgba(16,24,40,.06);}
+body.page-index .finder-panel label{display:block;margin-bottom:9px;}
+body.page-index #finder-choice{width:100%;font:inherit;border:2px solid #667085;border-radius:10px;padding:12px;min-height:48px;background:#fff;color:#101828;}
+body.page-index #finder-choice:focus-visible{outline:3px solid var(--brand);outline-offset:3px;}
+body.page-index .finder-answer{margin-top:18px;padding:17px;border-left:4px solid var(--brand);border-radius:8px;background:var(--brand-soft);}
+body.page-index .finder-answer-eyebrow{font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:.78rem;margin:0 0 5px;}
+body.page-index .finder-course{font-weight:800;font-size:1.08rem;margin:0 0 4px;}
+body.page-index .finder-explanation{font-size:.93rem;margin:0 0 12px;}
+body.page-index .finder-help{margin:12px 0 0;font-size:.84rem;}
+body.page-ia {--brand:#111;--brand-dark:#000;--brand-soft:#f4f4f4;--module:#111;--focus:#000;}
+body.page-ia .hero-panel{border-color:#111;}
+body.page-ia a:focus-visible{outline-color:#111;}
+@media(max-width:1000px){body.page-index #modulos .cards{grid-template-columns:repeat(2,minmax(0,1fr));}body.page-index .ia-standalone-card{max-width:calc((100% - 16px)/2);}}
+@media(max-width:740px){body.page-index .institutional-finder-layout{grid-template-columns:1fr;}body.page-index #modulos .cards{grid-template-columns:1fr;}body.page-index .ia-standalone-card{max-width:none;}body.page-index .institutional-finder{padding-block:26px;}}
+
+/* Jerarquía formativa: solo ajustes de legibilidad e identificación en el menú existente. */
+body[class^="page-"] .modules-dropdown .menu-group-title {
+    font-size:.76rem; font-weight:800; text-transform:uppercase;
+    letter-spacing:.035em; padding:10px 10px 3px; color:#344054;
+    border-top:1px solid #e2e6ec; list-style:none;
+}
+body[class^="page-"] .modules-dropdown .menu-group-title:first-child {border-top:0;padding-top:5px;}
+body[class^="page-"] .modules-dropdown li {list-style:none;}
+body[class^="page-"] .formation-relation {font-size:.94rem;line-height:1.5;margin:10px 0 12px;}
+body.page-index #especialista, body.page-index #modulos, body.page-index #microcredencial-ia {scroll-margin-top:110px;}
+body.page-ia .hero-panel,body.page-ia .hero-card,body.page-ia .panel {border-color:#242424;}
+body.page-ia .hero .btn-primary,body.page-ia #inscripcion .btn-primary {background:#111;color:#fff;border-color:#111;}
+body.page-ia .hero .btn-primary:hover,body.page-ia #inscripcion .btn-primary:hover {background:#333;color:#fff;}
+body.page-index .module-color-ia .ects {background:rgba(255,255,255,.19);}

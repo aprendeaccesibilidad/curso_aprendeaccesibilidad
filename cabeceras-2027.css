@@ -1,0 +1,77 @@
+/* A11y · Cabeceras 2027. Mensajes completos, sin límites de 42 rem, en la
+   anchura de la tarjeta hero y no en la columna de texto. */
+body[class^="page-"] .hero-main > .hero-meta-bar {
+  box-sizing: border-box;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1.1rem;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin: clamp(14px,2vw,22px) 0 0;
+  padding: 15px 20px;
+  border: 1px solid #d6dae1;
+  border-left: 5px solid var(--brand, #831453);
+  border-radius: 12px;
+  background: #f7f8fa;
+  color: #152237;
+  font-size: clamp(.9rem,1.1vw,1rem);
+  line-height: 1.5;
+  box-shadow: none;
+}
+body[class^="page-"] .hero-meta-bar .hero-meta-label {
+  flex: 0 0 auto;
+  font-size: .83rem;
+  text-transform: uppercase;
+  letter-spacing: .035em;
+  color: var(--brand, #831453);
+  font-weight: 850;
+}
+body[class^="page-"] .hero-meta-bar .hero-meta-detail {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  font-weight: 650;
+}
+@media (min-width: 780px) {
+  body[class^="page-"] .hero-meta-bar .hero-meta-detail + .hero-meta-detail {
+    border-left: 1px solid #c6ccd5;
+    padding-left: 1.1rem;
+  }
+}
+@media (max-width: 779px) {
+  body[class^="page-"] .hero-main > .hero-meta-bar {
+    gap: .4rem;
+    margin-top: 12px;
+    padding: 14px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  body[class^="page-"] .hero-meta-bar .hero-meta-detail {width:100%;}
+}
+/* Portada: conserva la composición existente de marca, título y CTA; mensaje a todo el ancho. */
+body.page-index:not(.page-specialist) .hero-main > .hero-meta-bar {
+  grid-column: 1 / -1;
+}
+/* Fichas y Especialista: el aviso es una tercera celda horizontal debajo de ambas columnas. */
+body[class^="page-module-"] .hero-main > .hero-meta-bar,
+body.page-ia .hero-main > .hero-meta-bar,
+body.page-specialist .hero-main > .hero-meta-bar {
+  grid-column: 1 / -1;
+}
+/* Reequilibrar el espacio de la cabecera sin cambiar la identidad institucional. */
+@media (min-width: 901px) {
+  body[class^="page-"] .topbar {padding-top: 14px;padding-bottom: 16px;}
+  body[class^="page-"] .topbar .nav {row-gap: 14px;}
+}
+/* Migas compactas y legibles también al hacer zoom o en móvil. */
+body[class^="page-module-"] .breadcrumbs ol,
+body.page-ia .breadcrumbs ol {
+  row-gap: 5px;
+  line-height: 1.5;
+}
+body[class^="page-module-"] .breadcrumbs li[aria-current="page"] {
+  overflow-wrap: anywhere;
+}
