@@ -41,7 +41,7 @@ body.page-index .hero-main{gap:18px 34px;padding:clamp(22px,3.5vw,46px)}
 body.page-index .hero-title-block{align-self:end}
 body.page-index .hero .h1{max-width:19ch;font-size:clamp(2.2rem,5vw,4rem);line-height:1.03;letter-spacing:-.048em;color:#000;margin:.2rem 0 .7rem}
 body.page-index .hero-copy{grid-column:1;max-width:660px;padding:0;align-self:start}
-body.page-index .hero .lead{max-width:54ch;font-size:clamp(1.05rem,1.55vw,1.2rem);color:#000;line-height:1.5}
+body.page-index .hero .lead{max-width:100%;font-size:clamp(1.05rem,1.55vw,1.2rem);color:#000;line-height:1.5}
 body.page-index .hero .eyebrow{color:#000;font-size:.75rem;letter-spacing:.06em}
 body.page-index .hero .actions{margin-top:18px}
 body.page-index .hero .actions .btn-alt{color:#000;background:#fff}

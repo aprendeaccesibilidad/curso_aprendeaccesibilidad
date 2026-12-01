@@ -15,7 +15,7 @@
 - [M1. Fundamentos en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo1-fundamentos.html)
   - Principios de accesibilidad digital, diversidad funcional, tecnologías de apoyo, barreras habituales, normativa y criterios WCAG aplicados al contexto profesional.
 
-- [M2. Diseño en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo2-diseño.html)
+- [M2. Diseño en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo2-diseno.html)
   - Diseño inclusivo de interfaces, arquitectura de información, componentes, sistemas de diseño, color, tipografía, formularios, navegación y prototipado accesible.
 
 - [M3. Codificación en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo3-codificacion.html)
