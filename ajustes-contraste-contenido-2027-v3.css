@@ -12,6 +12,52 @@ body[class^="page-module-"] .sidebar .panel nav a:focus-visible {
   outline-offset:3px;
   box-shadow:0 0 0 2px #fff inset;
 }
+
+body[class^="page-"] .topbar .site-nav .menu li:has(> a[aria-current="page"]),
+body[class^="page-"] .topbar .site-nav .menu li:hover:has(> a),
+body[class^="page-"] .topbar .site-nav .menu > li:has(> .modules-menu:not([open]) a[aria-current="page"]),
+body[class^="page-"] .topbar .site-nav .menu > li:hover:has(> .modules-menu:not([open])) {
+  background:#641041;
+  border-radius:8px;
+}
+
+body[class^="page-"] .topbar .site-nav .menu > li:has(> a, > .modules-menu) {
+  align-self:stretch;
+  display:grid;
+  align-items:center;
+  min-height:3.25rem;
+  border-radius:0;
+}
+
+body[class^="page-"] .topbar .site-nav .menu :is(a:any-link, .modules-menu > summary) {
+  font-weight:800;
+  transition:none;
+  transform:none;
+}
+
+body[class^="page-"] .topbar .site-nav .menu :is(a:not(.btn), .modules-menu > summary) {
+  padding-inline:12px;
+}
+
+body[class^="page-"] .topbar .site-nav .menu a:any-link[aria-current="page"],
+body[class^="page-"] .topbar .site-nav .menu li:hover > a:any-link,
+body[class^="page-"] .topbar .site-nav .menu > li:hover > .modules-menu:not([open]) > summary,
+body[class^="page-"] .topbar .modules-menu[open] > summary:hover,
+body[class^="page-"] .topbar .modules-menu:not([open]):has(a[aria-current="page"]) > summary,
+body[class^="page-module-"] .sidebar .panel nav a[aria-current="location"] {
+  color:#fff !important;
+  background:#641041 !important;
+  border-radius:8px;
+  text-decoration:underline;
+  text-decoration-color:currentColor !important;
+  text-decoration-thickness:3px;
+  text-underline-offset:.25em;
+}
+
+body[class^="page-module-"] .sidebar .panel nav a[aria-current="location"] {
+  font-weight:800;
+}
+
 /* Meses completos: permitir dos líneas si la tarjeta se estrecha. */
 body[class^="page-module-"] .session-card .session-month {
   font-size:clamp(.84rem,1.25vw,1rem);

@@ -48,8 +48,6 @@ body[class^="page-"] .topbar .modules-menu .modules-dropdown a:is(:hover,:focus-
  background:var(--brand,#831453)!important;
  border-radius:8px;text-decoration:none;
 }
-body[class^="page-"] .topbar .site-nav .menu a:not(.btn):is(:hover,:focus-visible,[aria-current="page"]),
-body[class^="page-"] .topbar .modules-menu summary:is(:hover,:focus-visible){padding-inline:9px;}
 /* En escritorio, las tarjetas colocan los ECTS en la esquina, no bajo el título. */
 body.page-index .module header .module-heading-row {display:flex;align-items:flex-start;justify-content:space-between;gap:15px;min-height:56px;}
 body.page-index .module header .module-heading-row h3 {flex:1;min-width:0;margin:0;line-height:1.24;}
