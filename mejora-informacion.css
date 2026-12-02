@@ -87,6 +87,34 @@ body.page-ia .preparation-note {font-size:.87rem;color:#475467;margin-top:15px;}
 body[class^="page-module-"] .hero-main {padding:38px 42px;gap:24px;}
 body[class^="page-module-"] .hero h1 {font-size:clamp(2.25rem,3.6vw,3.55rem);line-height:1.05;letter-spacing:-.015em;}
 body[class^="page-module-"] .hero .lead {font-size:1.06rem;line-height:1.52;}
+body.page-specialist .method-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+body[class^="page-module-"] .method-steps article,
+body.page-specialist .method-grid .method-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  column-gap: clamp(.75rem, 2vw, 1.25rem);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+body[class^="page-module-"] .method-steps article > svg,
+body.page-specialist .method-grid .method-card > svg {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: clamp(3rem, 8vw, 4.5rem);
+  height: clamp(3rem, 8vw, 4.5rem);
+  margin: 0;
+}
+
+body[class^="page-module-"] .method-steps article > :is(h3, p),
+body.page-specialist .method-grid .method-card > :is(h3, p) {
+  grid-column: 2;
+}
 body[class^="page-module-"] .hero .actions{margin-top:15px;}
 body[class^="page-module-"] .hero .preinscription-note {margin-top:12px;}
 body.page-ia .hero-main{padding:38px 42px;gap:24px;}
