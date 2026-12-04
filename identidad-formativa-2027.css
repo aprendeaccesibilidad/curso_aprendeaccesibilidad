@@ -7,12 +7,14 @@ body.page-module-3{--brand:#254A5C;--module:#254A5C;--brand-dark:#17303c}
 body.page-module-4{--brand:#4D7D32;--module:#4D7D32;--brand-dark:#355622}
 body.page-module-5{--brand:#9F1F14;--module:#9F1F14;--brand-dark:#74150e}
 body.page-ia{--brand:#000;--brand-dark:#000;--brand-soft:#f4f4f4;--module:#000}
+body[class^="page-module-"]{--focus:var(--module)}
 body.page-index .module-color-m1{--c:var(--m1)}
 body.page-index .module-color-m2{--c:var(--m2)}
 body.page-index .module-color-m3{--c:var(--m3)}
 body.page-index .module-color-m4{--c:var(--m4)}
 body.page-index .module-color-m5{--c:var(--m5)}
 body.page-index .module-color-ia{--c:var(--ia)}
+body.page-index .module:is(.module-color-m1,.module-color-m2,.module-color-m3,.module-color-m4,.module-color-m5){--focus:var(--c)}
 body.page-index #encuentra-curso .finder-tile-badge-m1{background:var(--m1)}
 body.page-index #encuentra-curso .finder-tile-badge-m2{background:var(--m2)}
 body.page-index #encuentra-curso .finder-tile-badge-m3{background:var(--m3)}

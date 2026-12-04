@@ -13,18 +13,23 @@
 ## Microcredenciales
 
 - [M1. Fundamentos en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo1-fundamentos.html)
+  - [Ficha oficial en la UdL](https://www.formaciopermanent.udl.cat/ca/programes-formatius/cursos/5324/)
   - Principios de accesibilidad digital, diversidad funcional, tecnologías de apoyo, barreras habituales, normativa y criterios WCAG aplicados al contexto profesional.
 
 - [M2. Diseño en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo2-diseno.html)
+  - [Ficha oficial en la UdL](https://www.formaciopermanent.udl.cat/ca/programes-formatius/cursos/5325/)
   - Diseño inclusivo de interfaces, arquitectura de información, componentes, sistemas de diseño, color, tipografía, formularios, navegación y prototipado accesible.
 
 - [M3. Codificación en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo3-codificacion.html)
+  - [Ficha oficial en la UdL](https://www.formaciopermanent.udl.cat/ca/programes-formatius/cursos/5326/)
   - HTML semántico, CSS accesible, interacción con teclado, foco visible, JavaScript responsable y WAI-ARIA.
 
 - [M4. Evaluación en Accesibilidad Digital](https://aprendeaccesibilidad.udl.cat/modulo4-evaluacion.html)
+  - [Ficha oficial en la UdL](https://www.formaciopermanent.udl.cat/ca/programes-formatius/cursos/5327/)
   - Metodologías de evaluación WCAG-EM, revisión manual y con herramientas, aplicación de WCAG, priorización de barreras, elaboración de informes y comunicación de resultados.
 
 - [M5. Documentos Digitales Accesibles](https://aprendeaccesibilidad.udl.cat/modulo5-documentos.html)
+  - [Ficha oficial en la UdL](https://www.formaciopermanent.udl.cat/ca/programes-formatius/cursos/5323/)
   - Creación, revisión y corrección de documentos PDF y Word accesibles: estructura, estilos, tablas, imágenes, orden de lectura, metadatos y validación.
 
 ## Público destinatario

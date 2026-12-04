@@ -3,12 +3,12 @@
    Se aplican al pasar el puntero, al enfocar con teclado y al seleccionar sección. */
 body[class^="page-module-"] .sidebar .panel nav a:is(:hover, :focus-visible, :active, .is-current, [aria-current="location"], [aria-current="true"], [aria-current="page"]) {
   color:#ffffff !important;
-  background:var(--brand, #831453) !important;
+  background:var(--module) !important;
   text-decoration-color:#ffffff !important;
   border-color:transparent;
 }
 body[class^="page-module-"] .sidebar .panel nav a:focus-visible {
-  outline:3px solid var(--brand,#831453);
+  outline:3px solid var(--module);
   outline-offset:3px;
   box-shadow:0 0 0 2px #fff inset;
 }
@@ -43,10 +43,17 @@ body[class^="page-"] .topbar .site-nav .menu a:any-link[aria-current="page"],
 body[class^="page-"] .topbar .site-nav .menu li:hover > a:any-link,
 body[class^="page-"] .topbar .site-nav .menu > li:hover > .modules-menu:not([open]) > summary,
 body[class^="page-"] .topbar .modules-menu[open] > summary:hover,
-body[class^="page-"] .topbar .modules-menu:not([open]):has(a[aria-current="page"]) > summary,
-body[class^="page-module-"] .sidebar .panel nav a[aria-current="location"] {
+body[class^="page-"] .topbar .modules-menu:not([open]):has(a[aria-current="page"]) > summary {
   color:#fff !important;
   background:#641041 !important;
+}
+
+body[class^="page-"] .topbar .site-nav .menu a:any-link[aria-current="page"],
+body[class^="page-"] .topbar .site-nav .menu li:hover > a:any-link,
+body[class^="page-"] .topbar .site-nav .menu > li:hover > .modules-menu:not([open]) > summary,
+body[class^="page-"] .topbar .modules-menu[open] > summary:hover,
+body[class^="page-"] .topbar .modules-menu:not([open]):has(a[aria-current="page"]) > summary,
+body[class^="page-module-"] .sidebar .panel nav a[aria-current="location"] {
   border-radius:8px;
   text-decoration:underline;
   text-decoration-color:currentColor !important;
